@@ -1,1 +1,1 @@
-ncma-api:latest
+node:lts-alpine
